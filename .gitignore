@@ -1,0 +1,31 @@
+node_modules/
+dist/
+*.tgz
+SHA256SUMS.txt
+.dsh-buildrc.json
+
+# 凭据与令牌：任何承载凭据的形态一律不入库
+*.token
+*.credentials
+
+
+
+# ===== 本地开发产物与工具状态：不参与构建与运行 =====
+# 本地工具状态（编辑器/代理/索引），与项目可用性无关
+.zcode/
+.dsh/
+.serena/
+.claude/
+.qoder/
+coverage/
+.nyc_output/
+.vitest/
+*.bak
+*.tmp
+tmp-*/
+.env.local
+*.sqlite
+*.sqlite3
+# 发布链路与开发复盘：本地维护，不影响插件使用
+docs/GITHUB-PUSH-PIPELINE.md
+scripts/push-github-api.mjs
